@@ -1,6 +1,4 @@
-fastapi
-uvicorn
+streamlit
+tensorflow-cpu
 numpy
 pillow
-python-multipart
-tensorflow-cpu
